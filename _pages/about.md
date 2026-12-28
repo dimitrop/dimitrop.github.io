@@ -5,7 +5,7 @@ header:
 layout: about
 title: about
 permalink: /
-subtitle: <b>Associate Professor</b>, <a href="https://en.uoa.gr/">National and Kapodistrian University of Athens</a><br><b>Head of the Reliability Engineering and Cybersecurity Directorate</b>, <a href="https://grnet.gr/en/">GRNET</a>
+subtitle: <b>Associate Professor</b>, <a href="https://en.uoa.gr/">National and Kapodistrian University of Athens</a><br><b>Head of the Cybersecurity and Digital Resilience Directorate</b>, <a href="https://grnet.gr/en/">GRNET</a>
 
 profile:
   align: right
@@ -33,11 +33,11 @@ latest_posts:
 I am an Associate Professor at the
 [National and Kapodistrian University of Athens](https://www.uoa.gr)
 (NKUA) in the [Department of Business Administration](https://www.ba.uoa.gr/en/),
-and Head of the Reliability Engineering and Cybersecurity Directorate at the
+where I lead the [ASSERT Lab](https://assert.ba.uoa.gr/).
+I am also Head of the Cybersecurity and Digital Resilience Directorate at the
 [National Infrastructures for Research and Technology](https://grnet.gr/en/) (GRNET),
-where I lead the design and implementation of
-advanced infrastructures supporting governmental
-and academic services used by millions of Greek citizens.
+where my teams and I safeguard national infrastructures
+and services used by millions of Greek citizens.
 
 I earned my Ph.D. in
 [Secure Software Development Technologies](https://thesis.ekt.gr/thesisBookReader/id/43152#page/1/mode/2up)
