@@ -7,6 +7,10 @@ nav: true
 nav_order: 7
 ---
 
+- **When AI Agrees Too Much: Manipulating Automated Code Review via Bias Injection**, December 2026.  
+  24th Athens PL Seminar, Software Engineering Laboratory (SoftLab),
+  National Technical University of Athens, Athens, Greece.
+
 - **The GRNET Security Blueprint: Safeguarding Public Services and Infrastructures at Scale**, June, 2026.
   The SONIC Project Stakeholders Event, ADACOM, Athens, Greece.
 
