@@ -5,18 +5,14 @@ title: projects
 description: # Research and development projects
 nav: true
 nav_order: 5
+sections:
+  - id: leadership
+    label: Project Leadership
+  - id: participation
+    label: Other Project Participation
 ---
-
-<!-- Quick Navigation -->
-<div class="projects-navigation" style="margin-bottom: 2rem; padding: 1rem; background-color: var(--global-card-bg-color); border-radius: 8px;">
-  <strong>Jump to:</strong>
-  <span onclick="document.getElementById('leadership').scrollIntoView({behavior: 'smooth'})" style="cursor: pointer; color: var(--global-theme-color); margin: 0 0.5rem; text-decoration: underline;">Project Leadership</span> |
-  <span onclick="document.getElementById('participation').scrollIntoView({behavior: 'smooth'})" style="cursor: pointer; color: var(--global-theme-color); margin: 0 0.5rem; text-decoration: underline;">Other Project Participation</span>
-</div>
 
 ## <span id="leadership"><b>Project Leadership</b></span>
-
----
 
 ### Current
 
@@ -34,11 +30,7 @@ nav_order: 5
   Funded by the European Commission
   (CEF-TC-2016-3, ref. 2016-EL-IA-0123).
 
-<div style="width: 100%; height: 3px; background: linear-gradient(to right, transparent, var(--global-theme-color), transparent); margin: 3rem 0;"></div>
-
 ## <span id="participation"><b>Other Project Participation</b></span>
-
----
 
 ### Current
 

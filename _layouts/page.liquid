@@ -14,6 +14,10 @@ layout: default
     <p class="post-description">{{ page.description }}</p>
   </header>
 
+  {% if page.sections or page.section_nav %}
+    {% include section_nav.liquid %}
+  {% endif %}
+
   <article>
     {{ content }}
   </article>

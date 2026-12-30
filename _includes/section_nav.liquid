@@ -1,0 +1,135 @@
+{% comment %}
+  In-page section menu, shown under the page title and kept visible (sticky)
+  under the navbar while scrolling. The current section is underlined.
+
+  Set it up in a page's front matter, either with explicit sections:
+    sections:
+      - id: awards        # id of the heading to jump to
+        label: Awards     # text shown in the menu
+  or, on the publications page, with `section_nav: years` to list the year
+  headings that jekyll-scholar generates (`section_nav_from: 2019` lists
+  2019 onwards and groups older years under "Earlier").
+{% endcomment %}
+<nav class="section-nav" aria-label="On this page">
+  <ul>
+    {% for s in page.sections %}
+      <li>
+        <a href="#{{ s.id }}">{{ s.label }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>
+<script>
+  (function () {
+    // Read now (currentScript is only set while this script runs), but build
+    // the menu once the headings further down the page exist.
+    var nav = document.currentScript.previousElementSibling;
+    var list = nav.querySelector("ul");
+    document.addEventListener("DOMContentLoaded", init);
+
+    function init() {
+
+    {% if page.section_nav == 'years' %}
+      // Year headings have no id: give them one and add a link for each year
+      // from section_nav_from onwards; older years share one "Earlier" link.
+      var fromYear = {{ page.section_nav_from | default: 0 }};
+      var addedEarlier = false;
+      function addLink(id, text) {
+        var li = document.createElement("li");
+        li.innerHTML = '<a href="#' + id + '">' + text + "</a>";
+        list.appendChild(li);
+      }
+      document.querySelectorAll(".post article h2.bibliography").forEach(function (h) {
+        var year = h.textContent.trim();
+        h.id = "y" + year;
+        if (parseInt(year, 10) >= fromYear) {
+          addLink(h.id, year);
+        } else if (!addedEarlier) {
+          addLink(h.id, "Earlier");
+          list.lastElementChild.classList.add("earlier");
+          nav.setAttribute("data-from", fromYear);
+          addedEarlier = true;
+        }
+      });
+    {% endif %}
+
+    // Keep the bar just below the fixed navbar.
+    var navbar = document.getElementById("navbar");
+    function placeBar() {
+      var h = navbar ? navbar.offsetHeight : 0;
+      nav.style.top = h + "px";
+      document.documentElement.style.setProperty("--section-nav-offset", h + nav.offsetHeight + 12 + "px");
+    }
+    placeBar();
+    window.addEventListener("resize", placeBar);
+
+    // Underline the section currently in view.
+    var links = Array.prototype.slice.call(nav.querySelectorAll("a"));
+    var clicked = null; // link clicked last; kept underlined while the page scrolls to it
+    var settle = null;
+
+    function targetOf(a) {
+      return document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1)));
+    }
+    function setActive(link) {
+      links.forEach(function (a) {
+        a.classList.toggle("active", a === link);
+      });
+    }
+    function update() {
+      if (clicked) return;
+      // Visible links only (the publication filters can hide some), in page order.
+      var visible = links.filter(function (a) {
+        return !a.parentElement.hidden && targetOf(a);
+      });
+      if (!visible.length) return;
+      var line = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--section-nav-offset")) || 0) + 8;
+      var current = visible[0];
+      visible.forEach(function (a) {
+        if (targetOf(a).getBoundingClientRect().top <= line) current = a;
+      });
+      // At the very bottom, short last sections never reach the top: mark the last one.
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        current = visible[visible.length - 1];
+      }
+      setActive(current);
+    }
+
+    nav.addEventListener("click", function (e) {
+      var a = e.target.closest("a");
+      if (!a) return;
+      clicked = a;
+      setActive(a);
+    });
+    window.addEventListener(
+      "scroll",
+      function () {
+        if (clicked) {
+          // Release the clicked link once scrolling has stopped.
+          clearTimeout(settle);
+          settle = setTimeout(function () {
+            clicked = null;
+          }, 200);
+          return;
+        }
+        update();
+      },
+      { passive: true }
+    );
+    // A real scroll by the user (wheel, touch, keys) releases the clicked link at once.
+    ["wheel", "touchmove", "keydown"].forEach(function (ev) {
+      window.addEventListener(
+        ev,
+        function () {
+          if (clicked) {
+            clicked = null;
+            update();
+          }
+        },
+        { passive: true }
+      );
+    });
+    update();
+    }
+  })();
+</script>

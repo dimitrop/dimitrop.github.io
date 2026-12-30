@@ -1,0 +1,27 @@
+{% assign s = site.data.socials %}
+<ul class="hero-links">
+  {% if s.email %}
+    <li><a href="mailto:{{ s.email }}">Email</a></li>
+  {% endif %}
+  {% if s.scholar_userid %}
+    <li><a href="https://scholar.google.com/citations?user={{ s.scholar_userid }}">Scholar</a></li>
+  {% endif %}
+  {% if s.dblp_url %}
+    <li><a href="{{ s.dblp_url }}">DBLP</a></li>
+  {% endif %}
+  {% if s.orcid_id %}
+    <li><a href="https://orcid.org/{{ s.orcid_id }}">ORCID</a></li>
+  {% endif %}
+  {% if s.linkedin_username %}
+    <li><a href="https://www.linkedin.com/in/{{ s.linkedin_username }}">LinkedIn</a></li>
+  {% endif %}
+  {% if s.x_username %}
+    <li><a href="https://x.com/{{ s.x_username }}">X</a></li>
+  {% endif %}
+  {% if s.mastodon_username %}
+    <li><a rel="me" href="https://{{ s.mastodon_username }}">Mastodon</a></li>
+  {% endif %}
+  {% if s.bluesky_url %}
+    <li><a href="{{ s.bluesky_url }}">Bluesky</a></li>
+  {% endif %}
+</ul>

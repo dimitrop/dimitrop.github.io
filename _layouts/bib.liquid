@@ -1,6 +1,6 @@
 ---
 ---
-<div class="row">
+<div class="row" data-pubtype="{{ entry.pubtype | strip }}">
   {% if site.enable_publication_thumbnails %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
@@ -222,75 +222,80 @@
     </div>
 
     <!-- Links/Buttons /Users/dimitro/Software/dimitrop.github.io/_layouts/about.liquid -->
+    <!-- Award, shown as text (emoji stripped; a trophy icon is added instead) -->
+    {% if entry.award %}
+      {% assign award_text = entry.award | remove: '🏆' | strip %}
+      <div class="pub-award"><i class="ti ti-trophy" aria-hidden="true"></i> {{ award_text }}</div>
+    {% endif %}
     <div class="links">
-      {% if entry.award %}
-        <a class="award btn btn-sm z-depth-0" role="button">
-          {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awarded{% endif -%}
-        </a>
+      {% if entry.pdf %}
+        {% if entry.pdf contains '://' %}
+          {% assign pdf_url = entry.pdf %}
+        {% else %}
+          {% assign pdf_url = entry.pdf | prepend: '/assets/pdf/' | relative_url %}
+        {% endif %}
+        <a href="{{ pdf_url }}"><i class="ti ti-file-text" aria-hidden="true"></i>PDF</a>
       {% endif %}
-      {% if entry.abstract %}
-        <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+      {% if entry.code %}
+        <a href="{{ entry.code }}"><i class="ti ti-code" aria-hidden="true"></i>Code</a>
       {% endif %}
       {% if entry.doi %}
-        <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
+        <a href="https://doi.org/{{ entry.doi }}"><i class="ti ti-link" aria-hidden="true"></i>DOI</a>
       {% endif %}
       {% if entry.arxiv %}
-        <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
+        <a href="http://arxiv.org/abs/{{ entry.arxiv }}"><i class="ti ti-file-description" aria-hidden="true"></i>arXiv</a>
       {% endif %}
       {% if entry.hal %}
-        <a href="https://hal.science/{{ entry.hal }}" class="btn btn-sm z-depth-0" role="button">HAL</a>
+        <a href="https://hal.science/{{ entry.hal }}"><i class="ti ti-file-description" aria-hidden="true"></i>HAL</a>
+      {% endif %}
+      {% if entry.abstract %}
+        <a class="abstract" role="button"><i class="ti ti-file-description" aria-hidden="true"></i>Abstract</a>
       {% endif %}
       {% if entry.bibtex_show %}
-        <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+        <a class="bibtex" role="button"><i class="ti ti-quote" aria-hidden="true"></i>BibTeX</a>
       {% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}
-          <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
+          {% assign html_url = entry.html %}
         {% else %}
-          <a href="{{ entry.html | prepend: '/assets/html/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
+          {% assign html_url = entry.html | prepend: '/assets/html/' | relative_url %}
         {% endif %}
-      {% endif %}
-      {% if entry.pdf %}
-        {% if entry.pdf contains '://' %}
-          <a href="{{ entry.pdf }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
-        {% else %}
-          <a href="{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
-        {% endif %}
+        <a href="{{ html_url }}"><i class="ti ti-world" aria-hidden="true"></i>HTML</a>
       {% endif %}
       {% if entry.supp %}
         {% if entry.supp contains '://' %}
-          <a href="{{ entry.supp }}" class="btn btn-sm z-depth-0" role="button">Supp</a>
+          {% assign supp_url = entry.supp %}
         {% else %}
-          <a href="{{ entry.supp | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Supp</a>
+          {% assign supp_url = entry.supp | prepend: '/assets/pdf/' | relative_url %}
         {% endif %}
+        <a href="{{ supp_url }}"><i class="ti ti-file-text" aria-hidden="true"></i>Supplement</a>
       {% endif %}
       {% if entry.video and site.enable_video_embedding %}
-        <a class="abstract btn btn-sm z-depth-0" role="button">Video</a>
+        <a class="abstract" role="button"><i class="ti ti-video" aria-hidden="true"></i>Video</a>
       {% elsif entry.video %}
-        <a href="{{ entry.video }}" class="btn btn-sm z-depth-0" role="button">Video</a>
-      {% endif %}
-      {% if entry.blog %}
-        <a href="{{ entry.blog }}" class="btn btn-sm z-depth-0" role="button">Blog</a>
-      {% endif %}
-      {% if entry.code %}
-        <a href="{{ entry.code }}" class="btn btn-sm z-depth-0" role="button">Code</a>
-      {% endif %}
-      {% if entry.poster %}
-        {% if entry.poster contains '://' %}
-          <a href="{{ entry.poster }}" class="btn btn-sm z-depth-0" role="button">Poster</a>
-        {% else %}
-          <a href="{{ entry.poster | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Poster</a>
-        {% endif %}
+        <a href="{{ entry.video }}"><i class="ti ti-video" aria-hidden="true"></i>Video</a>
       {% endif %}
       {% if entry.slides %}
         {% if entry.slides contains '://' %}
-          <a href="{{ entry.slides }}" class="btn btn-sm z-depth-0" role="button">Slides</a>
+          {% assign slides_url = entry.slides %}
         {% else %}
-          <a href="{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Slides</a>
+          {% assign slides_url = entry.slides | prepend: '/assets/pdf/' | relative_url %}
         {% endif %}
+        <a href="{{ slides_url }}"><i class="ti ti-presentation" aria-hidden="true"></i>Slides</a>
+      {% endif %}
+      {% if entry.poster %}
+        {% if entry.poster contains '://' %}
+          {% assign poster_url = entry.poster %}
+        {% else %}
+          {% assign poster_url = entry.poster | prepend: '/assets/pdf/' | relative_url %}
+        {% endif %}
+        <a href="{{ poster_url }}"><i class="ti ti-presentation" aria-hidden="true"></i>Poster</a>
+      {% endif %}
+      {% if entry.blog %}
+        <a href="{{ entry.blog }}"><i class="ti ti-external-link" aria-hidden="true"></i>Blog</a>
       {% endif %}
       {% if entry.website %}
-        <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
+        <a href="{{ entry.website }}"><i class="ti ti-world" aria-hidden="true"></i>Website</a>
       {% endif %}
     </div>
     {% if site.enable_publication_badges %}
@@ -394,13 +399,6 @@
           {% endif %}
         </div>
       {% endif %}
-    {% endif %}
-
-    {% if entry.award %}
-      <!-- Hidden Award block -->
-      <div class="award hidden d-print-inline">
-        <p>{{ entry.award | markdownify }}</p>
-      </div>
     {% endif %}
 
     {% if entry.abstract %}

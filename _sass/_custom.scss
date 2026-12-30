@@ -1,0 +1,729 @@
+/*******************************************************************************
+ * Site customizations (colors, typography, navbar).
+ * Imported last in assets/css/main.scss so it overrides the al-folio defaults.
+ ******************************************************************************/
+
+// Palette ---------------------------------------------------------------------
+
+// Web fonts are loaded in _config.yml (third_party_libraries.google_fonts).
+$serif-font-stack: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+$sans-font-stack:
+  "Inter",
+  -apple-system,
+  BlinkMacSystemFont,
+  "Segoe UI",
+  Roboto,
+  "Helvetica Neue",
+  Arial,
+  sans-serif;
+
+:root {
+  --site-heading-color: #15181c;
+  --site-accent-soft: #e8f0f8;
+
+  --global-bg-color: #f9f8f6; // near-neutral off-white
+  --global-card-bg-color: #f9f8f6;
+  --global-text-color: #22272e;
+  --global-text-color-light: #6b727b;
+  --global-theme-color: #1f4e79;
+  --global-hover-color: #1f4e79;
+  --global-hover-text-color: #ffffff;
+  --global-divider-color: #e6e5e2;
+  --global-code-bg-color: #f1f2f4;
+  --global-highlight-color: #1f4e79;
+  --global-footer-bg-color: #f9f8f6;
+  --global-footer-text-color: #6b727b;
+  --global-footer-link-color: #1f4e79;
+}
+
+html[data-theme="dark"] {
+  --site-heading-color: #f1f3f5;
+  --site-accent-soft: #1e2a36;
+
+  --global-bg-color: #16181c;
+  --global-text-color: #d4d7dc;
+  --global-text-color-light: #9aa1aa;
+  --global-theme-color: #7fb2e5;
+  --global-hover-color: #7fb2e5;
+  --global-hover-text-color: #16181c;
+  --global-divider-color: #2c3036;
+  --global-code-bg-color: #23262b;
+  --global-card-bg-color: #1d2025;
+  --global-highlight-color: #7fb2e5;
+  --global-footer-bg-color: #16181c;
+  --global-footer-text-color: #9aa1aa;
+  --global-footer-link-color: #7fb2e5;
+}
+
+// Typography ------------------------------------------------------------------
+
+body {
+  font-family: $sans-font-stack;
+  font-size: 16px;
+  font-weight: 350; // same light weight on every page
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--site-heading-color);
+  font-family: $serif-font-stack;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  line-height: 1.25;
+}
+
+a {
+  color: var(--global-theme-color);
+
+  &:hover,
+  &:focus-visible {
+    color: var(--global-hover-color);
+    text-decoration: underline 1px;
+    text-underline-offset: 0.2em;
+  }
+}
+
+// Navbar ----------------------------------------------------------------------
+
+.navbar {
+  opacity: 1;
+  background-color: color-mix(in srgb, var(--global-bg-color) 96%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+// Bootstrap drops the navbar container's side padding at desktop widths, which
+// makes the navbar 30px wider than the content column. Restore it so the name
+// and the last menu item line up with the content's left and right edges.
+.navbar[class*="navbar-expand"] > .container {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.navbar[class*="navbar-expand"] {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.navbar.navbar-light {
+  .navbar-brand.title {
+    color: var(--site-heading-color);
+    font-family: $serif-font-stack;
+    font-size: 1.15rem;
+    font-weight: 600 !important;
+
+    span {
+      color: inherit;
+      font-weight: inherit !important;
+    }
+
+    &:hover {
+      color: var(--global-theme-color);
+    }
+  }
+
+  .navbar-nav .nav-item .nav-link {
+    color: var(--global-text-color-light);
+    font-size: 0.9rem;
+    font-weight: 450;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 0.15rem;
+
+    &:hover {
+      color: var(--global-theme-color);
+    }
+  }
+
+  .navbar-nav .nav-item.active > .nav-link {
+    color: var(--site-heading-color);
+    font-weight: 500;
+    border-bottom-color: var(--global-theme-color);
+
+    &:hover {
+      color: var(--global-theme-color);
+    }
+  }
+}
+
+@media (min-width: 992px) {
+  .navbar.navbar-light .navbar-nav .nav-item .nav-link {
+    margin: 0 0 0 0.85rem;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  // Menu items start right after the name (not pushed to the right edge);
+  // only the light/dark toggle stays at the far right.
+  .navbar .navbar-nav {
+    flex-grow: 1;
+    margin-left: 0.75rem !important;
+  }
+
+  .navbar .navbar-nav .toggle-container {
+    margin-left: auto;
+  }
+
+  .navbar .toggle-container #light-toggle {
+    margin-right: 0;
+    padding-right: 0;
+  }
+}
+
+// Footer ----------------------------------------------------------------------
+
+footer.fixed-bottom {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+// Homepage --------------------------------------------------------------------
+
+.about-page {
+  .hero {
+    display: grid;
+    grid-template-columns: 170px minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem 2.4rem;
+    padding: 0.5rem 0 1rem;
+
+    &:not(:has(.hero-photo)) {
+      grid-template-columns: 1fr;
+    }
+
+    // Circular photo: the photo (786x976, background blurred) is cropped to a
+    // square from the top and zoomed in very slightly around the face.
+    .hero-photo {
+      width: 170px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.08),
+        0 4px 14px rgba(0, 0, 0, 0.1);
+
+      figure,
+      picture {
+        display: block;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+        transform: scale(1.04);
+        transform-origin: 50% 40%;
+      }
+    }
+
+    h1.post-title {
+      margin: 0.2rem 0 0.5rem;
+      font-size: 2.2rem;
+    }
+
+    .affiliation {
+      color: var(--global-text-color-light);
+      margin: 0 0 1rem;
+      line-height: 1.5;
+
+      b {
+        color: var(--global-text-color);
+        font-weight: 600;
+      }
+
+      a {
+        color: var(--global-text-color);
+        text-decoration: underline;
+        text-decoration-color: var(--global-divider-color);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.2em;
+
+        &:hover {
+          color: var(--global-theme-color);
+          text-decoration-color: var(--global-theme-color);
+        }
+      }
+    }
+  }
+
+  // One row on desktop; wraps only on narrow screens.
+  .hero-links {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.35rem 0.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.82rem;
+    white-space: nowrap;
+
+    @media (max-width: 767px) {
+      flex-wrap: wrap;
+    }
+
+    li {
+      color: inherit;
+    }
+
+    a {
+      display: inline-block;
+      padding: 0.12rem 0.55rem;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 999px;
+      color: var(--global-text-color);
+
+      &:hover {
+        color: var(--global-theme-color);
+        border-color: var(--global-theme-color);
+        background: var(--site-accent-soft);
+        text-decoration: none;
+      }
+    }
+  }
+
+  .header-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin: 1rem 0 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+    margin: 2.6rem 0 1rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .section-more {
+    margin-left: 0.6rem;
+    font-family: $sans-font-stack;
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--global-theme-color);
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: underline 1px;
+      text-underline-offset: 0.2em;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .about-page .hero {
+    grid-template-columns: 1fr;
+    padding-top: 0.5rem;
+
+    .hero-photo {
+      width: 150px;
+    }
+
+    h1.post-title {
+      font-size: 1.8rem;
+    }
+  }
+}
+
+// News list: date on the left, item on the right, thin rules between rows.
+
+.news table {
+  margin-bottom: 0;
+
+  tr + tr th,
+  tr + tr td {
+    border-top: 1px solid var(--global-divider-color) !important;
+  }
+
+  th,
+  td {
+    padding: 0.55rem 0;
+  }
+
+  th {
+    width: 8.5rem !important;
+    padding-right: 1rem;
+    color: var(--global-text-color-light);
+    font-size: 0.88rem;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+}
+
+// Publications ----------------------------------------------------------------
+
+// Venue labels (enable_publication_thumbnails) sit in an 8.5rem column on the
+// left, like the news dates; without them the entry uses the full width.
+.publications ol.bibliography li > .row {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  margin: 0;
+
+  > [class*="col"] {
+    flex: none;
+    width: auto;
+    max-width: none;
+    padding: 0;
+  }
+
+  > .abbr {
+    padding-right: 1rem;
+  }
+
+  &:not(:has(> .abbr)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 575px) {
+  .publications ol.bibliography li > .row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.publications ol.bibliography li {
+  margin-bottom: 0;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  &:last-child {
+    border-bottom: 0;
+  }
+
+  // Venue label (e.g. ICSE '27) in the left column: small outlined tag.
+  .abbr abbr.badge {
+    width: auto !important;
+    margin: 0.15rem 0 0;
+    padding: 0.05rem 0.4rem;
+    background: transparent !important;
+    border: 1px solid var(--global-theme-color);
+    border-radius: 3px !important;
+    color: var(--global-theme-color) !important;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.45;
+    white-space: nowrap;
+
+    a,
+    div {
+      color: inherit !important;
+    }
+  }
+
+  .title {
+    color: var(--site-heading-color);
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .author,
+  .periodical {
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+
+  .author {
+    margin-top: 0.15rem;
+    color: var(--global-text-color-light);
+
+    a {
+      color: inherit;
+      border-bottom: 0;
+    }
+
+    > em {
+      color: var(--global-text-color);
+      font-weight: 600;
+      border-bottom: 0;
+    }
+  }
+
+  .periodical {
+    margin-top: 0.2rem;
+  }
+
+  // Award: one line in warm amber with a trophy icon.
+  .pub-award {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin-top: 0.35rem;
+    padding: 0.05rem 0.55rem;
+    border-radius: 4px;
+    background: #fff3d6;
+    color: #8a4b00;
+    font-size: 0.82rem;
+    font-weight: 600;
+
+    i {
+      color: inherit;
+      font-size: 0.95rem;
+    }
+  }
+
+  // Links: small navy icon + label, separated by a thin gray middle dot.
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 0.35rem;
+    font-size: 0.85rem;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      color: var(--global-theme-color);
+      cursor: pointer;
+
+      i {
+        color: inherit;
+        font-size: 0.95rem;
+      }
+
+      &:hover {
+        color: var(--site-heading-color);
+        text-decoration: none;
+      }
+
+      & + a::before {
+        content: "·";
+        margin: 0 0.55rem;
+        color: var(--global-divider-color);
+      }
+    }
+  }
+}
+
+html[data-theme="dark"] .publications ol.bibliography li .pub-award {
+  background: #3a2c12;
+  color: #f0c674;
+}
+
+// In-page section menu (_includes/section_nav.liquid) -------------------------
+
+.section-nav {
+  position: sticky;
+  top: 57px; // replaced at runtime with the navbar's real height
+  z-index: 5;
+  margin: 0 0 1.5rem;
+  background: var(--global-bg-color);
+  border-bottom: 1px solid var(--global-divider-color);
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 1.4rem;
+    margin: 0;
+    padding: 0.55rem 0 0;
+    list-style: none;
+    font-size: 0.88rem;
+  }
+
+  li {
+    color: inherit;
+  }
+
+  a {
+    display: inline-block;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    color: var(--global-text-color-light);
+    white-space: nowrap;
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+
+    &.active {
+      color: var(--site-heading-color);
+      border-bottom-color: var(--global-theme-color);
+    }
+  }
+}
+
+// Jump targets land below the navbar and the section menu.
+.post article [id] {
+  scroll-margin-top: var(--section-nav-offset, 110px);
+}
+
+// Section headings on inner pages: same look as on the homepage.
+.post article > h2 {
+  font-size: 1.4rem;
+  margin: 2.6rem 0 1rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  b {
+    font-weight: inherit;
+  }
+
+  &:first-child {
+    margin-top: 0.5rem;
+  }
+}
+
+// Year headings in the publications list: small, muted, with a rule below.
+.publications h2.bibliography {
+  margin: 2.2rem 0 0.2rem;
+  padding: 0 0 0.3rem;
+  border-top: 0;
+  border-bottom: 1px solid var(--global-divider-color);
+  color: var(--global-text-color-light);
+  font-family: $sans-font-stack;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-align: left;
+
+  &:first-of-type {
+    margin-top: 0.5rem;
+  }
+}
+
+// Publication type filters (_includes/pub_filters.liquid).
+.pub-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1.25rem;
+
+  button {
+    padding: 0.2rem 0.75rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--global-text-color);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    cursor: pointer;
+
+    .count {
+      margin-left: 0.2rem;
+      color: var(--global-text-color-light);
+      font-size: 0.78rem;
+    }
+
+    &:hover {
+      border-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+    }
+
+    &.active {
+      border-color: var(--global-theme-color);
+      background: var(--site-accent-soft);
+      color: var(--global-theme-color);
+
+      .count {
+        color: inherit;
+      }
+    }
+  }
+}
+
+.publications [hidden],
+.section-nav [hidden] {
+  display: none !important;
+}
+
+// A link that reads like the surrounding text (same color), marked only by a
+// faint underline. Use in Markdown as [text](url){: .quiet-link}.
+a.quiet-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--global-divider-color);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+
+  &:hover {
+    color: var(--global-theme-color);
+    text-decoration-color: var(--global-theme-color);
+  }
+}
+
+strong,
+b {
+  font-weight: 600;
+}
+
+// Sub-headings inside a section must stay smaller than the section heading
+// (h2, 1.4rem). h3 (e.g. "Current" / "Completed" on projects) is a small,
+// muted label like the publication years; h4 (course names on teaching) is a
+// regular serif title.
+.post article h3 {
+  margin: 1.6rem 0 0.6rem;
+  color: var(--global-text-color-light);
+  font-family: $sans-font-stack;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+// A thin rule above each h4 separates entries (e.g. courses on teaching),
+// matching the lines between publications and news items.
+.post article h4 {
+  margin: 1.6rem 0 0.4rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--global-divider-color);
+  font-family: $serif-font-stack;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--site-heading-color);
+}
+
+// Light/dark toggle: only two icons. Show the sun in light mode and the moon in
+// dark mode, based on the theme actually shown (also when following the device).
+html #light-toggle #light-toggle-system {
+  display: none !important;
+}
+
+html[data-theme="light"] #light-toggle #light-toggle-light,
+html[data-theme="dark"] #light-toggle #light-toggle-dark {
+  display: block !important;
+  padding-left: 10px;
+  padding-top: 12px;
+}
+
+html[data-theme="light"] #light-toggle #light-toggle-dark,
+html[data-theme="dark"] #light-toggle #light-toggle-light {
+  display: none !important;
+}
+
+// Links inside running text (bio, news, talks, service, honors, teaching): a
+// touch heavier than the light body text so they read as links. Links with their
+// own styling (paper links, pills, menus, "all … →", quiet links) are unaffected,
+// and links inside bold text stay bold.
+.post article p a:not(.quiet-link),
+.post article li a:not(.quiet-link),
+.news td a {
+  font-weight: 400;
+}
+
+.post article strong a,
+.post article b a,
+.post article .publications li a {
+  font-weight: inherit;
+}
+
+// Less space between the navbar and the start of each page (Bootstrap's mt-5
+// on the main container is 3rem).
+.container[role="main"] {
+  margin-top: 2rem !important;
+}

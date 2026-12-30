@@ -1,7 +1,4 @@
 ---
-header:
-  image: NY.jpg
-
 layout: about
 title: about
 permalink: /
@@ -9,7 +6,7 @@ subtitle: <b>Associate Professor</b>, <a href="https://en.uoa.gr/">National and 
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic_2_blur.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <!--<p>555 your office number</p>
@@ -32,24 +29,38 @@ latest_posts:
 
 I am an Associate Professor at the
 [National and Kapodistrian University of Athens](https://www.uoa.gr)
-(NKUA) in the [Department of Business Administration](https://www.ba.uoa.gr/en/),
+(NKUA) in the [Department of Business Administration](https://ba.uoa.gr/),
 where I lead the [ASSERT Lab](https://assert.ba.uoa.gr/).
 I am also Head of the Cybersecurity and Digital Resilience Directorate at the
 [National Infrastructures for Research and Technology](https://grnet.gr/en/) (GRNET),
 where my teams and I safeguard national infrastructures
 and services used by millions of Greek citizens.
 
-I earned my Ph.D. in
-[Secure Software Development Technologies](https://thesis.ekt.gr/thesisBookReader/id/43152#page/1/mode/2up)
-from the [Athens University of Economics and Business](https://www.aueb.gr/en),
-where I was advised by Professor [Diomidis Spinellis](https://www2.dmst.aueb.gr/dds/)
-and worked as a Postdoctoral Researcher in the
-[Computer Science Department](https://www.cs.columbia.edu/) at
-[Columbia University](https://www.columbia.edu/) with Professor
-[Angelos Keromytis](https://angelosk.github.io/).
+I hold a Ph.D. in software security from the [Athens University of Economics and Business](https://www.aueb.gr/en),
+where I was advised by [Diomidis Spinellis](https://www2.dmst.aueb.gr/dds/)
+and worked on defending against critical application attacks
+such as SQL injection and cross-site scripting.
+I then spent two years as a Postdoctoral Researcher in the
+[Computer Science Department](https://www.cs.columbia.edu/) of
+[Columbia University](https://www.columbia.edu/),
+where I was a member of the Network Security Lab,
+led by [Angelos Keromytis](https://angelosk.github.io/).
 
 I am interested in building software that is both reliable and secure.
 My research combines ideas from software engineering, computer security,
-programming languages, and systems.
-I believe in bridging the gap between theoretical advances and
-practical tools that can be adopted in real-world settings.
+programming languages, and systems, and spans program analysis, software testing,
+and empirical studies of software ecosystems.
+More recently, I have been exploring how large language models can help detect
+software defects, and the security risks that AI-assisted development introduces.
+I believe in bridging the gap between theoretical advances and practical tools
+that can be adopted in real-world settings.
+
+Over the years, tools from my groups have revealed bugs and vulnerabilities
+in widely used production systems and helped their developers fix them.
+At GRNET, I co-designed
+[AppStack](https://www.usenix.org/publications/loginonline/appstack-agile-platform-running-digital-public-services),
+the platform behind numerous digital public services,
+contributing to the country's digital transformation.
+My work has received [several distinctions](/honors/), including the
+[NKUA Research Excellence Award](/assets/img/award-1.jpg)
+and a [Distinguished Paper Award](/assets/img/pldi_22_dpa.jpg) at PLDI.

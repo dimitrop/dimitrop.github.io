@@ -7,5 +7,5 @@ related_posts: false
 
 I will present our paper "When AI Agrees Too Much: Manipulating Automated Code Review via Bias Injection"
 at the 24th Athens PL Seminar,
-organized by the Software Engineering Laboratory (SoftLab) at [NTUA](https://ntua.gr/en/),
+organized by SoftLab at [NTUA](https://ntua.gr/en/),
 on December 30.

@@ -1,0 +1,77 @@
+{% comment %}
+  Filter buttons for the publications page. Each entry carries its bib
+  `pubtype` (data-pubtype, set in _layouts/bib.liquid); a button shows only
+  that type. Years left empty, and their links in the section menu, are hidden.
+  Types with no entries get no button.
+{% endcomment %}
+<div class="pub-filters" role="group" aria-label="Filter publications by type">
+  <button type="button" class="active" data-filter="all">All</button>
+  <button type="button" data-filter="conference">Conferences</button>
+  <button type="button" data-filter="journal">Journals</button>
+  <button type="button" data-filter="bookchapter">Book chapters</button>
+  <button type="button" data-filter="magazine">Magazines</button>
+</div>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var bar = document.querySelector('.pub-filters');
+    var buttons = Array.prototype.slice.call(bar.querySelectorAll('button'));
+    var entries = Array.prototype.slice.call(document.querySelectorAll('.publications ol.bibliography > li'));
+    function typeOf(li) {
+      var row = li.querySelector('[data-pubtype]');
+      return row ? row.getAttribute('data-pubtype') : '';
+    }
+
+    // Counts on the buttons; drop buttons for types with no entries.
+    buttons.forEach(function (b) {
+      var f = b.getAttribute('data-filter');
+      var n =
+        f === 'all'
+          ? entries.length
+          : entries.filter(function (li) {
+              return typeOf(li) === f;
+            }).length;
+      if (n === 0) {
+        b.remove();
+        return;
+      }
+      b.insertAdjacentHTML('beforeend', ' <span class="count">' + n + '</span>');
+    });
+
+    function apply(f) {
+      entries.forEach(function (li) {
+        li.hidden = f !== 'all' && typeOf(li) !== f;
+      });
+      document.querySelectorAll('.publications h2.bibliography').forEach(function (h) {
+        var list = h.nextElementSibling;
+        var empty = !list || !list.querySelector(':scope > li:not([hidden])');
+        h.hidden = empty;
+        if (list) list.hidden = empty;
+        // Hide this year's link in the section menu, if it has one.
+        var link = h.id && document.querySelector('.section-nav a[href="#' + h.id + '"]');
+        if (link) link.parentElement.hidden = empty;
+      });
+      // "Earlier" points at the newest visible year older than the cut-off.
+      var earlier = document.querySelector('.section-nav li.earlier');
+      if (earlier) {
+        var from = parseInt(document.querySelector('.section-nav').getAttribute('data-from'), 10);
+        var first = Array.prototype.slice.call(document.querySelectorAll('.publications h2.bibliography')).find(function (h) {
+          return !h.hidden && parseInt(h.textContent, 10) < from;
+        });
+        earlier.hidden = !first;
+        if (first) earlier.querySelector('a').setAttribute('href', '#' + first.id);
+      }
+
+      bar.querySelectorAll('button').forEach(function (b) {
+        var on = b.getAttribute('data-filter') === f;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', on);
+      });
+    }
+
+    bar.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (b) apply(b.getAttribute('data-filter'));
+    });
+    apply('all');
+  });
+</script>

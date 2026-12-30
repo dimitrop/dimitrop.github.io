@@ -5,189 +5,69 @@ title: teaching
 description: # Courses and teaching activities
 nav: true
 nav_order: 6
+sections:
+  - id: current
+    label: Current Courses
+  - id: past
+    label: Past Courses
 ---
 
-<!-- Quick Navigation -->
-<div class="teaching-navigation" style="margin-bottom: 2rem; padding: 1rem; background-color: var(--global-card-bg-color); border-radius: 8px;">
-  <strong>Jump to:</strong>
-  <span onclick="document.getElementById('current').scrollIntoView({behavior: 'smooth'})" style="cursor: pointer; color: var(--global-theme-color); margin: 0 0.5rem; text-decoration: underline;">Current Courses</span> | 
-  <span onclick="document.getElementById('past').scrollIntoView({behavior: 'smooth'})" style="cursor: pointer; color: var(--global-theme-color); margin: 0 0.5rem; text-decoration: underline;">Past Courses</span>
-</div>
+## <span id="current">Current Courses</span>
 
-## <span id="current"><b>Current Courses</b></span>
+All at the [Department of Business Administration](https://ba.uoa.gr/),
+National and Kapodistrian University of Athens.
 
----
+#### Distributed Ledger Technologies
 
-#### Distributed Ledger Technologies (BA286)
+2024–present
 
-**Department of Business Administration, National and Kapodistrian University of Athens**  
-_2024–Present_
+Distributed ledgers and decentralized systems, from theory to hands-on blockchain development.
 
-This course provides an in-depth exploration of
-distributed ledger technologies and decentralized systems.
-Students gain both theoretical knowledge and practical
-skills in blockchain development and cryptographic protocols.
+**Topics:** DeFi, blockchain mechanics, Proof of Work and Proof of Stake, Bitcoin and UTXOs,
+Ethereum and smart contracts, Solidity, smart contract testing and security,
+zero-knowledge proofs (SNARKs).  
+**Inspired by:** [DeFi](https://defi-learning.org/f22) (UC Berkeley),
+[Blockchain lectures](https://www.youtube.com/playlist?list=PLOa3v6xgsJullbz4uD13nm-U5D_cw0xLh) (Arthur Gervais),
+[Cryptocurrency Engineering and Design](https://ocw.mit.edu/courses/mas-s62-cryptocurrency-engineering-and-design-spring-2018/) (MIT).
 
-**Topics Covered:**
+#### Data Security and Privacy
 
-- Decentralized Finance (DeFi)
-- Blockchain Mechanics
-- Consensus Mechanisms: Proof of Work and Proof of Stake
-- Bitcoin and UTXOs
-- Ethereum and Smart Contracts
-- Solidity Programming
-- Smart Contract Testing and Security
-- Zero-Knowledge Proofs (SNARKs)
+2022–present
 
-**Course Materials:**
+Core concepts of data security and privacy, with hands-on exercises.
 
-- [Course Website](https://eclass.uoa.gr/courses/BA286/) (requires student credentials)
+**Topics:** threat modeling, symmetric and asymmetric cryptography, malleability,
+hashing and collision attacks, security architectures, application security,
+user authentication, TLS and HTTPS, systems security and privilege separation,
+malware analysis.  
+**Inspired by:** [Computer Systems Security](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/) (MIT),
+[Cryptography](https://crypto.stanford.edu/~dabo/courses/OnlineCrypto/) (Stanford).
 
-**Courses & Resources That Inspired This Material:**
+#### Algorithms and Business Analytics
 
-- [Decentralized Finance (DeFi) Course](https://defi-learning.org/f22) - UC Berkeley
-- [Blockchain Course](https://www.youtube.com/playlist?list=PLOa3v6xgsJullbz4uD13nm-U5D_cw0xLh) - YouTube lecture series by Arthur Gervais
-- [Cryptocurrency Engineering and Design](https://ocw.mit.edu/courses/mas-s62-cryptocurrency-engineering-and-design-spring-2018/) - MIT OpenCourseWare
+2021–present
 
----
+Algorithms and data structures, each introduced through a real-world problem.
 
-#### Data Security and Privacy (BA153)
+**Topics:** data structures, graphs, DFS and BFS, topological sort, Bellman-Ford and Dijkstra,
+PageRank, critical path, strongest paths, basic cryptography.  
+**Inspired by:** Panos Louridas,
+[Real-World Algorithms: A Beginner's Guide](https://www.amazon.com/Real-World-Algorithms-Beginners-Guide-Press/dp/0262035707).
 
-**Department of Business Administration, National and Kapodistrian University of Athens**  
-_2022–Present_
+#### Introduction to Programming
 
-This course covers topics in data security and privacy,
-combining fundamental concepts with hands-on security exercises.
-Students learn to identify threats, apply cryptographic techniques,
-and secure modern systems.
+2022–present
 
-**Topics Covered:**
+Programming in Python, from basic syntax to object-oriented programming.
 
-- Threat Modeling
-- Symmetric and Asymmetric Cryptography
-- Malleability and Cryptographic Vulnerabilities
-- Hashing and Collision Attacks
-- Security Architectures
-- Application Security
-- User Authentication Mechanisms
-- TLS & HTTPS Protocols
-- Systems Security and Privilege Separation
-- Malware Analysis
+**Topics:** branching and iteration, strings, guess and check, functions and recursion,
+tuples, lists and dictionaries, testing, debugging and exceptions, classes and inheritance,
+program efficiency.  
+**Inspired by:** [Introduction to Computer Science and Programming in Python](https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/) (MIT).
 
-**Hands-on Tools:**
+## <span id="past">Past Courses</span>
 
-- [DVWA](https://github.com/digininja/DVWA)
-- [Bandit](https://overthewire.org/wargames/bandit/)
-
-**Course Materials:**
-
-- [Course Website](https://eclass.uoa.gr/courses/BA153/) (requires student credentials)
-
-**Courses & Resources That Inspired This Material:**
-
-- [Computer Systems Security](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/) - MIT OpenCourseWare
-- [Cryptography Course ](https://crypto.stanford.edu/~dabo/courses/OnlineCrypto/) - Stanford University
-
----
-
-#### Algorithms and Business Analytics (BA132)
-
-**Department of Business Administration, National and Kapodistrian University of Athens**  
-_2021–Present_
-
-This course introduces algorithmic thinking and data structures
-through real-world problems and applications.
-Each topic begins with practical problems and
-then presents algorithms to solve them,
-demonstrating the wide applicability of algorithmic
-concepts to business and everyday challenges.
-
-**Topics Covered:**
-
-- Data Structures
-- Graphs and Graph Representations
-- Graph Traversal: DFS and BFS
-- Topological Sort
-- Bellman-Ford and Dijkstra
-- Google's PageRank Algorithm
-- Critical Path
-- Strongest Path Problems
-- Basic Cryptography
-
-**Real-World Applications:**
-
-- Stock Span Problem
-- Arbitrage Detection
-- Data Compression
-- Paragraph Line Breaking
-
-**Course Materials:**
-
-- [Course Website](https://eclass.uoa.gr/courses/BA132/) (requires student credentials)
-
-**Courses & Resources That Inspired This Material:**
-
-- Lectures and book by Prof. Panos Louridas: [Real-World Algorithms: A Beginner's Guide](https://www.amazon.com/Real-World-Algorithms-Beginners-Guide-Press/dp/0262035707)
-
----
-
-#### Introduction to Programming (BA142)
-
-**Department of Business Administration, National and Kapodistrian University of Athens**  
-_2022–Present_
-
-An introductory course covering basic programming concepts using Python.
-Students learn computational thinking,
-problem-solving strategies,
-and develop practical coding skills from
-basic syntax to object-oriented programming.
-
-**Topics Covered:**
-
-- Branching and Iteration
-- String Manipulation
-- Guess and Check
-- Approximations and Bisection
-- Decomposition and Abstractions
-- Functions and Recursion
-- Data Structures: Tuples, Lists, and Dictionaries
-- Aliasing, Mutability, and Cloning
-- Testing, Debugging, and Exceptions
-- Assertions and Error Handling
-- Object-Oriented Programming
-- Classes and Inheritance
-- Program Efficiency and Complexity
-
-**Course Materials:**
-
-- [Course Website](https://eclass.uoa.gr/courses/BA142/) (requires student credentials)
-
-**Courses & Resources That Inspired This Material:**
-
-- [Introduction to Computer Science and Programming in Python](https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/) - MIT OpenCourseWare
-
-<div style="width: 100%; height: 3px; background: linear-gradient(to right, transparent, var(--global-theme-color), transparent); margin: 3rem 0;"></div>
-
-## <span id="past"><b>Past Courses</b></span>
-
----
-
-#### Introduction to Computer Science
-
-**Department of Business Administration, National and Kapodistrian University of Athens**  
-_2020–2024_
-
-#### Introduction to Computer Science
-
-**Department of Management Science and Technology, Athens University of Economics and Business**  
-_2017–2020_
-
-#### Software Robustness and Security
-
-**Department of Management Science and Technology, Athens University of Economics and Business**  
-_2017–2020_
-
-#### Computer Security
-
-**Department of Informatics and Telecommunications, National and Kapodistrian University of Athens**  
-_2017–2018_
+- **Introduction to Computer Science**, Department of Business Administration, NKUA, 2020–2024
+- **Introduction to Computer Science**, Department of Management Science and Technology, AUEB, 2017–2020
+- **Software Robustness and Security**, Department of Management Science and Technology, AUEB, 2017–2020
+- **Computer Security**, Department of Informatics and Telecommunications, NKUA, 2017–2018

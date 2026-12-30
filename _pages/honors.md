@@ -5,14 +5,14 @@ title: honors & awards
 description: # Honors, awards, and recognitions
 nav: true
 nav_order: 4
+sections:
+  - id: awards
+    label: Awards
+  - id: fellowships
+    label: Fellowships
+  - id: recognitions
+    label: Other Recognitions
 ---
-
-<div class="honors-navigation" style="margin-bottom: 2rem; padding: 1rem; background-color: var(--global-card-bg-color); border-radius: 8px;">
-  <strong>Jump to:</strong>
-  <span onclick="document.getElementById('awards').scrollIntoView({behavior: 'smooth'})" style="cursor: pointer; color: var(--global-theme-color); margin: 0 0.5rem; text-decoration: underline;">Awards</span> | 
-  <span onclick="document.getElementById('fellowships').scrollIntoView({behavior: 'smooth'})" style="cursor: pointer; color: var(--global-theme-color); margin: 0 0.5rem; text-decoration: underline;">Fellowships</span> | 
-  <span onclick="document.getElementById('recognitions').scrollIntoView({behavior: 'smooth'})" style="cursor: pointer; color: var(--global-theme-color); margin: 0 0.5rem; text-decoration: underline;">Other Recognitions</span>
-</div>
 
 ## <span id="awards">Awards</span>
 
@@ -58,8 +58,6 @@ nav_order: 4
   (Information Management and Computer Security)
   received a Highly Commended Award from Emerald publishers as part of the "Literati Network Awards for Excellence" 2012.
 
-<div style="width: 100%; height: 3px; background: linear-gradient(to right, transparent, var(--global-theme-color), transparent); margin: 3rem 0;"></div>
-
 ## <span id="fellowships">Fellowships</span>
 
 - **[Postdoctoral Research Funding Scholarship: Action II](https://www.balab.aueb.gr/action-ii2.html)**,
@@ -77,8 +75,6 @@ nav_order: 4
   Co-financed by the European Union (European Social Fund)
   and Greek national funds through the Operational Program "Education and Lifelong Learning"
   of the National Strategic Reference Framework (NSRF) (Ref. 4-15-6).
-
-<div style="width: 100%; height: 3px; background: linear-gradient(to right, transparent, var(--global-theme-color), transparent); margin: 3rem 0;"></div>
 
 ## <span id="recognitions">Other Recognitions</span>
 
