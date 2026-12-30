@@ -51,23 +51,26 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/talks/";
           },
+        },{id: "nav-news",
+          title: "news",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/news/";
+          },
+        },{id: "nav-assert",
+          title: "assert",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/assert/";
+          },
         },{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
-          description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
-          description: "",
-          section: "News",},{id: "news-i-will-serve-on-the-program-committee-for-oopsla-26",
+            },},{id: "news-i-will-serve-on-the-program-committee-for-oopsla-26",
           title: 'I will serve on the program committee for OOPSLA ‘26.',
           description: "",
           section: "News",},{id: "news-our-paper-pyxray-practical-cross-language-call-graph-construction-through-object-layout-analysis-has-been-accepted-at-icse-26",
@@ -127,7 +130,7 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-the-bourne-identity-provenance-aware-vulnerability-analysis-for-python-applications-has-been-accepted-at-icse-27",
           title: 'Our paper “The Bourne Identity: Provenance-Aware Vulnerability Analysis for Python Applications” has been...',
           description: "",
-          section: "News",},{id: "news-i-will-present-our-paper-when-ai-agrees-too-much-manipulating-automated-code-review-via-bias-injection-at-the-24th-athens-pl-seminar-organized-by-the-software-engineering-laboratory-softlab-at-ntua-on-december-30",
+          section: "News",},{id: "news-i-will-present-our-paper-when-ai-agrees-too-much-manipulating-automated-code-review-via-bias-injection-at-the-24th-athens-pl-seminar-organized-by-softlab-at-ntua-on-december-30",
           title: 'I will present our paper “When AI Agrees Too Much: Manipulating Automated Code...',
           description: "",
           section: "News",},{id: "projects-project-1",
