@@ -58,13 +58,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/news/";
           },
-        },{id: "nav-assert",
-          title: "assert",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/assert/";
-          },
         },{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",
@@ -72,6 +65,9 @@ ninja.data = [{
               window.location.href = "/books/the_godfather/";
             },},{id: "news-i-will-serve-on-the-program-committee-for-oopsla-26",
           title: 'I will serve on the program committee for OOPSLA ‘26.',
+          description: "",
+          section: "News",},{id: "news-i-will-moderate-the-panel-the-security-perspective-of-qkd-at-qci-days-athens-2025-which-will-focus-on-eu-wide-standardization-certification-and-regulatory-clarity-for-interoperable-quantum-key-distribution-qkd-deployments",
+          title: 'I will moderate the panel “The Security Perspective of QKD” at QCI Days...',
           description: "",
           section: "News",},{id: "news-our-paper-pyxray-practical-cross-language-call-graph-construction-through-object-layout-analysis-has-been-accepted-at-icse-26",
           title: 'Our paper “PyXray: Practical Cross-Language Call Graph Construction through Object Layout Analysis” has...',
