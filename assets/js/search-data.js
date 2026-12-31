@@ -217,6 +217,13 @@ ninja.data = [{
           window.open("https://orcid.org/0000-0002-5061-9018", "_blank");
         },
       },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/dimitrop", "_blank");
+        },
+      },{
         id: 'social-linkedin',
         title: 'LinkedIn',
         section: 'Socials',
