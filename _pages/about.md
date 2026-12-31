@@ -64,4 +64,4 @@ At GRNET, I co-designed
 the platform behind numerous digital public services,
 contributing to Greece's digital transformation.
 I also helped deploy
-[Greece's first large-scale network secured with quantum key distribution (QKD)](https://arxiv.org/pdf/2403.08526).
+[the country's first large-scale network secured with quantum key distribution (QKD)](https://arxiv.org/pdf/2403.08526).
