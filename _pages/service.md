@@ -43,7 +43,7 @@ sections:
 - **ASE** [2024](https://conf.researchr.org/committee/ase-2024/ase-2024-papers-program-committee)
 - **MSR** [2024](https://2024.msrconf.org/committee/msr-2024-technical-papers-program-committee), [2021](https://2021.msrconf.org/committee/msr-2021-technical-papers-program-committee), [2020](https://2020.msrconf.org/committee/msr-2020-papers-program-committee)
 - **MSR Data Showcase** [2020](https://2020.msrconf.org/committee/msr-2020-data-showcase-program-committee)
-- **EuroSec** [2021](https://concordia-h2020.eu/eurosec-2021/), [2020](https://www.concordia-h2020.eu/eurosec-2020/)
+- **EuroSec** [2021](https://web.archive.org/web/20220112191601/https://concordia-h2020.eu/eurosec-2021/), [2020](https://web.archive.org/web/20210827041314/https://www.concordia-h2020.eu/eurosec-2020/)
 
 ## <span id="phd-committees">Ph.D. Thesis Committee Service</span>
 

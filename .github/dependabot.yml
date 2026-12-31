@@ -1,0 +1,13 @@
+# Keeps the GitHub Actions used by the workflows up to date.
+# Dependabot opens a pull request when an action has a new release
+# (including security fixes); nothing changes until the PR is merged.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
+        patterns:
+          - "*"

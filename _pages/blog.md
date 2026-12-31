@@ -14,6 +14,7 @@ pagination:
   trail:
     before: 1 # The number of links before the current page
     after: 3 # The number of links after the current page
+sitemap: false # page not published at a real address (permalink commented out)
 ---
 
 <div class="post">

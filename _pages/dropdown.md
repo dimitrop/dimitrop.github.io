@@ -10,4 +10,5 @@ children:
   - title: divider
   - title: blog
     permalink: # /blog/
+sitemap: false # page not published at a real address (permalink commented out)
 ---

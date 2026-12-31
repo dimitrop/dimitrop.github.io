@@ -1,0 +1,63 @@
+name: Site health
+
+# Checks the live site (https://dimitro.gr):
+# - after every deploy, and weekly: the main pages and the CV PDF load;
+# - weekly: links from the live pages to other sites still work.
+
+on:
+  workflow_run:
+    workflows: [Deploy site]
+    types: [completed]
+  schedule:
+    - cron: "0 6 * * 1" # Monday 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SITE: https://dimitro.gr
+
+jobs:
+  pages-load:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for GitHub Pages to publish ⏳
+        if: ${{ github.event_name == 'workflow_run' }}
+        run: sleep 180
+      - name: Check the main pages and the CV 🩺
+        run: |
+          fail=0
+          for path in / /publications/ /news/ /talks/ /service/ /honors/ /teaching/ /projects/ /assets/pdf/Mitropoulos_CV.pdf; do
+            code=$(curl -s -o /dev/null -L --retry 3 --retry-delay 20 -w '%{http_code}' "$SITE$path")
+            echo "$code $SITE$path"
+            [ "$code" = "200" ] || fail=1
+          done
+          if ! curl -sIL "$SITE/assets/pdf/Mitropoulos_CV.pdf" | grep -qi '^content-type: application/pdf'; then
+            echo "The CV is not served as a PDF"; fail=1
+          fi
+          exit $fail
+
+  external-links:
+    # weekly (or by hand); external links break over time even without changes here
+    if: ${{ github.event_name != 'workflow_run' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check links on the live pages 🔗
+        uses: lycheeverse/lychee-action@v2.0.2
+        with:
+          fail: true
+          # 403/429/999: publishers (ACM, Elsevier, Wiley, ...) and LinkedIn refuse automated requests
+          args: >-
+            --accept '100..=103,200..=299,403,429,999'
+            --max-retries 3 --timeout 30 --no-progress
+            --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
+            https://dimitro.gr/
+            https://dimitro.gr/publications/
+            https://dimitro.gr/news/
+            https://dimitro.gr/talks/
+            https://dimitro.gr/service/
+            https://dimitro.gr/honors/
+            https://dimitro.gr/teaching/
+            https://dimitro.gr/projects/
