@@ -1,7 +1,8 @@
 {% comment %}
   Filter buttons for the publications page. Each entry carries its bib
   `pubtype` (data-pubtype, set in _layouts/bib.liquid); a button shows only
-  that type. Years left empty, and their links in the section menu, are hidden.
+  that type; clicking it again shows everything. Years left empty, and their
+  links in the section menu, are hidden.
   Types with no entries get no button.
 {% endcomment %}
 <div class="pub-filters" role="group" aria-label="Filter publications by type">
@@ -68,9 +69,12 @@
       });
     }
 
+    // Clicking the active type again turns the filter off (back to All).
     bar.addEventListener('click', function (e) {
       var b = e.target.closest('button');
-      if (b) apply(b.getAttribute('data-filter'));
+      if (!b) return;
+      var f = b.getAttribute('data-filter');
+      apply(b.classList.contains('active') && f !== 'all' ? 'all' : f);
     });
     apply('all');
   });

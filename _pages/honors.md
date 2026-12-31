@@ -16,12 +16,12 @@ sections:
 
 ## <span id="awards">Awards</span>
 
-- **[Research Excellence Award NKUA](/assets/img/award-1.jpg)**,
+- **[NKUA Research Excellence Award](/assets/img/award-1.jpg)**,
   April 2025.  
-  An award presented by the
+  Presented by the
   [National and Kapodistrian University of Athens (NKUA)](https://www.uoa.gr/)
-  to selected faculty members as a recognition of both their outstanding
-  and internationally acclaimed research contributions and their exceptional educational work.
+  to selected faculty members in recognition of outstanding,
+  internationally acclaimed research and exceptional teaching.
 
 - **[Distinguished Paper Award](/assets/img/pldi_22_dpa.jpg)**, July 2022.  
   Our paper [Finding Typing Compiler Bugs](https://theosotr.github.io/assets/pdf/pldi22.pdf)
@@ -37,26 +37,26 @@ sections:
 - **[Certificate of Appreciation](/assets/pdf/fse_honors.pdf)**, October 2021.  
   Awarded by the 29th ACM Joint European Software Engineering
   Conference and Symposium on the Foundations of Software Engineering
-  (ESEC/FSE '21) for service on the conference organization committee.
+  (ESEC/FSE '21) for service on the organizing committee.
 
 - **[Distinguished Artifact Award](/assets/pdf/ICSE2021-award-certificate-AE.pdf)**,
   May 2021.  
   Our replication package for the paper
   [Data-Oriented Differential Testing of Object-Relational Mapping Systems](/assets/pdf/SCAMS21.pdf)
   received a Distinguished Artifact Award at the
-  43rd International Conference on Software Engineering (ICSE '21).
+  43rd IEEE/ACM International Conference on Software Engineering (ICSE '21).
 
 - **[Best Data Showcase Award](/assets/img/msr18-award.jpg)**,
   May 2018.  
-  Our replication package for the paper
+  Our paper
   [VulinOSS: A Dataset of Security Vulnerabilities in Open-Source Systems](https://2018.msrconf.org/event/msr-2018-data-showcase-papers-vulinoss-a-dataset-of-security-vulnerabilities-in-open-source-systems)
-  received a Distinguished Artifact Award at the
+  received the Best Data Showcase Award at the
   15th International Conference on Mining Software Repositories (MSR '18).
 
 - **[Highly Commended Paper Award](http://www.emeraldinsight.com/doi/full/10.1108/imcs.2012.04620aaa.001)**, April 2012.  
-  Our paper [Countering Code Injection Attacks: A Unified Approach](https://www2.dmst.aueb.gr/dds/pubs/jrnl/2011-IMCS-CodeInjection/html/MKLS12.html)
-  (Information Management and Computer Security)
-  received a Highly Commended Award from Emerald publishers as part of the "Literati Network Awards for Excellence" 2012.
+  Our paper [Countering Code Injection Attacks: A Unified Approach](https://www2.dmst.aueb.gr/dds/pubs/jrnl/2011-IMCS-CodeInjection/html/MKLS12.html),
+  published in the _Information Management and Computer Security_ journal,
+  received a Highly Commended Award in the Emerald Literati Network Awards for Excellence 2012.
 
 ## <span id="fellowships">Fellowships</span>
 
@@ -70,7 +70,7 @@ sections:
   Awarded by the Athens University of Economics and Business (AUEB)
   to support postdoctoral research (Ref. EP-2166-01/01-01).
 
-- **[PhD Scholarship: Heracleitus II Research Funding Program](https://www.balab.aueb.gr/iraklitos-ii.html)**,
+- **[Ph.D. Scholarship: Heracleitus II Research Funding Program](https://www.balab.aueb.gr/iraklitos-ii.html)**,
   September 2010.  
   Co-financed by the European Union (European Social Fund)
   and Greek national funds through the Operational Program "Education and Lifelong Learning"
@@ -78,15 +78,15 @@ sections:
 
 ## <span id="recognitions">Other Recognitions</span>
 
-- **[Attending the 46th Anniversary of the Restoration of
+- **[Invitation to the 46th Anniversary of the Restoration of
   Democracy in Greece](/assets/img/invitation.jpeg)**, July 2020.  
-  Represented GRNET at the Presidential Palace during the anniversary
-  of the restoration of democracy. The invitation was extended
-  in recognition of the organization's significant contribution
-  to Greece's digital transformation amid the COVID-19 pandemic.
+  Represented GRNET at the Presidential Palace for the anniversary
+  of the restoration of democracy. The invitation recognized
+  GRNET's significant contribution to Greece's digital transformation
+  during the COVID-19 pandemic.
 
 - **[LASER Workshop Scholarship](http://www.laser-workshop.org/)**,
   October 2013.  
   Awarded by the Learning from Authoritative Security Experiment Results
-  (LASER) Workshop 2013 to present research at the workshop.
-  The scholarship covered registration, travel, and accommodation costs.
+  (LASER) Workshop 2013 to present research at the workshop,
+  covering registration, travel, and accommodation.

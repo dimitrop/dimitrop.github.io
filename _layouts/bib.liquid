@@ -222,10 +222,17 @@
     </div>
 
     <!-- Links/Buttons /Users/dimitro/Software/dimitrop.github.io/_layouts/about.liquid -->
-    <!-- Award, shown as text (emoji stripped; a trophy icon is added instead) -->
+    <!-- Awards, shown as text (emoji stripped); several awards separated by ";" each get their own trophy -->
     {% if entry.award %}
-      {% assign award_text = entry.award | remove: '🏆' | strip %}
-      <div class="pub-award"><i class="ti ti-trophy" aria-hidden="true"></i> {{ award_text }}</div>
+      {% assign awards = entry.award | remove: '🏆' | split: ';' %}
+      <div class="pub-awards">
+        {% for a in awards %}
+          {% assign award_text = a | strip %}
+          {% if award_text != '' %}
+            <div class="pub-award"><i class="ti ti-trophy" aria-hidden="true"></i> {{ award_text }}</div>
+          {% endif %}
+        {% endfor %}
+      </div>
     {% endif %}
     <div class="links">
       {% if entry.pdf %}

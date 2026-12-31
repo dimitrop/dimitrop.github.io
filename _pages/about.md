@@ -57,10 +57,11 @@ that can be adopted in real-world settings.
 
 Over the years, tools from my groups have revealed bugs and vulnerabilities
 in widely used production systems and helped their developers fix them.
+I have also supervised the development of well-established program analysis
+frameworks that subsequent research and practice builds upon.
 At GRNET, I co-designed
 [AppStack](https://www.usenix.org/publications/loginonline/appstack-agile-platform-running-digital-public-services),
 the platform behind numerous digital public services,
-contributing to the country's digital transformation.
-My work has received [several distinctions](/honors/), including the
-[NKUA Research Excellence Award](/assets/img/award-1.jpg)
-and a [Distinguished Paper Award](/assets/img/pldi_22_dpa.jpg) at PLDI.
+contributing to Greece's digital transformation.
+I also helped deploy
+[Greece's first large-scale network secured with quantum key distribution (QKD)](https://arxiv.org/pdf/2403.08526).

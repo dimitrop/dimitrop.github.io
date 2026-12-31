@@ -47,11 +47,11 @@ sections:
 
 ## <span id="phd-committees">Ph.D. Thesis Committee Service</span>
 
-- **Zoe Kotti**, _Data Analysis Applications in Software Engineering_,
+- **[Zoe Kotti](https://zkotti.github.io/)**, _Data Analysis Applications in Software Engineering_,
   Athens University of Economics and Business, 2025
-- **Ruben Opdebeeck**, _Static Analysis for Quality Assurance of Infrastructure as Code_,
+- **[Ruben Opdebeeck](https://ropdeb.ee/)**, _Static Analysis for Quality Assurance of Infrastructure as Code_,
   Vrije Universiteit Brussel, 2024
-- **Thodoris Sotiropoulos**, _Abstractions for Software Testing_,
+- **[Thodoris Sotiropoulos](https://theosotr.github.io/)**, _Abstractions for Software Testing_,
   Athens University of Economics and Business, 2022
 
 ## <span id="session">Session Chair</span>

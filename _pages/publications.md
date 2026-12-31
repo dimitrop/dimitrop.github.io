@@ -6,7 +6,7 @@ description: # publications in reversed chronological order.
 nav: true
 nav_order: 1
 section_nav: years
-section_nav_from: 2019
+section_nav_from: 2020
 ---
 
 <!-- Bibsearch Feature {% include bib_search.liquid %} -->

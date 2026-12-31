@@ -4,7 +4,7 @@ permalink: /assert/
 title: assert
 description: # The ASSERT Lab website (external)
 redirect: https://assert.ba.uoa.gr/
-nav: true
+nav: false
 nav_order: 9
 ---
 
