@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://dimitrop.github.io/sitemap.xml
+Sitemap: https://dimitro.gr/sitemap.xml
