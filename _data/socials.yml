@@ -25,6 +25,7 @@ scholar_userid: ryow8hIAAAAJ&hl # your Google Scholar ID
 dblp_url: https://dblp.org/pid/29/8061.html # your DBLP profile url
 orcid_id: 0000-0002-5061-9018 # your ORCID ID
 github_username: dimitrop # your GitHub user name
+cv_pdf: /assets/pdf/Mitropoulos_CV.pdf # CV pill on the about page (English CV)
 linkedin_username: dimitro # your LinkedIn user name
 x_username: d1m1tr0 # your X handle
 mastodon_username: mastodon.social/@dimitro # your mastodon instance+username in the format instance.tld/@username

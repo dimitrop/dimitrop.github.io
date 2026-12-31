@@ -1,5 +1,8 @@
 {% assign s = site.data.socials %}
 <ul class="hero-links">
+  {% if s.cv_pdf %}
+    <li><a href="{{ s.cv_pdf | relative_url }}">CV</a></li>
+  {% endif %}
   {% if s.email %}
     <li><a href="mailto:{{ s.email }}">Email</a></li>
   {% endif %}
