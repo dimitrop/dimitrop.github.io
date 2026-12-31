@@ -66,6 +66,9 @@ ninja.data = [{
             },},{id: "news-i-will-serve-on-the-program-committee-for-oopsla-26",
           title: 'I will serve on the program committee for OOPSLA ‘26.',
           description: "",
+          section: "News",},{id: "news-i-will-participate-in-the-panel-research-and-ai-at-beyond-2025-the-international-exhibition-and-conference-on-digital-technology-and-innovation-in-athens-as-part-of-the-session-artificial-intelligence-in-research-and-entrepreneurship-the-day-after",
+          title: 'I will participate in the panel “Research and AI” at BEYOND 2025, the...',
+          description: "",
           section: "News",},{id: "news-i-will-moderate-the-panel-the-security-perspective-of-qkd-at-qci-days-athens-2025-which-will-focus-on-eu-wide-standardization-certification-and-regulatory-clarity-for-interoperable-quantum-key-distribution-qkd-deployments",
           title: 'I will moderate the panel “The Security Perspective of QKD” at QCI Days...',
           description: "",
@@ -93,8 +96,14 @@ ninja.data = [{
           section: "News",},{id: "news-i-will-serve-on-the-program-committee-for-icse-27",
           title: 'I will serve on the program committee for ICSE ‘27.',
           description: "",
+          section: "News",},{id: "news-i-will-participate-in-the-session-innovation-and-secure-digital-systems-at-the-11th-dpo-amp-amp-ict-security-world-for-public-sector-conference",
+          title: 'I will participate in the session “Innovation and Secure Digital Systems” at the...',
+          description: "",
           section: "News",},{id: "news-i-will-serve-on-the-program-committee-for-raid-26",
           title: 'I will serve on the program committee for RAID ‘26.',
+          description: "",
+          section: "News",},{id: "news-i-will-participate-in-the-session-ai-amp-amp-ict-everywhere-data-centers-amp-amp-infrastructure-networks-at-the-27th-greek-ict-forum",
+          title: 'I will participate in the session “AI &amp;amp;amp; ICT everywhere: Data Centers &amp;amp;amp;...',
           description: "",
           section: "News",},{id: "news-i-was-invited-to-speak-at-the-17th-electrical-and-computer-engineering-student-conference-of-greece",
           title: 'I was invited to speak at the 17th Electrical and Computer Engineering Student...',
@@ -218,6 +227,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://github.com/dimitrop", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Mitropoulos_CV.pdf", "_blank");
         },
       },{
         id: 'social-linkedin',
