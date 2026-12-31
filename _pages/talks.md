@@ -9,7 +9,7 @@ nav_order: 7
 
 - **When AI Agrees Too Much: Manipulating Automated Code Review via Bias Injection**, December 2026.  
   24th Athens Programming Languages (PL) Seminar, Software Engineering Laboratory (SoftLab),
-  National Technical University of Athens, Athens, <span class="text-nowrap">Greece. <a href="/assets/img/PL_seminar_26.jpg" title="Photo from the event" aria-label="Photo from the event"><i class="fa-solid fa-camera" style="font-size: 0.9em; opacity: 0.65"></i></a></span>
+  National Technical University of Athens, Athens, Greece.
 
 - **The GRNET Security Blueprint: Safeguarding Public Services and Infrastructures at Scale**, June 2026.  
   The SONIC Project Stakeholders Event, ADACOM, Athens, Greece.
@@ -21,7 +21,7 @@ nav_order: 7
   Athens University of Economics and Business, Department of Accounting and Finance, Athens, Greece.
 
 - **[AppStack: An Open Source Cloud Native Platform for Running Digital Public Services](https://www.youtube.com/watch?v=Ed9r3nWLMFI)**, October 2024.  
-  USENIX SREcon24 Europe / Middle East / Africa (EMEA), Dublin, <span class="text-nowrap">Ireland. <a href="/assets/img/SREcon24.jpg" title="Photo from the event" aria-label="Photo from the event"><i class="fa-solid fa-camera" style="font-size: 0.9em; opacity: 0.65"></i></a></span>
+  USENIX SREcon24 Europe / Middle East / Africa (EMEA), Dublin, Ireland.
 
 - **Bloat Beneath Python's Scales: A Fine-Grained Inter-Project Dependency Analysis**, June 2024.  
   Software Systems Engineering Group (SSE) Seminar, University College London, UK.
@@ -31,7 +31,7 @@ nav_order: 7
 
 - **[Operating Digital Public Services with OSS](https://www.youtube.com/watch?v=I9ZQ4zvBvaw)**,
   November 2022.  
-  FOSSCOM (Free and Open-Source Software Communities Meeting), University of Thessaly, Lamia, <span class="text-nowrap">Greece. <a href="/assets/img/Fosscom_22.jpeg" title="Photo from the event" aria-label="Photo from the event"><i class="fa-solid fa-camera" style="font-size: 0.9em; opacity: 0.65"></i></a></span>
+  FOSSCOM (Free and Open-Source Software Communities Meeting), University of Thessaly, Lamia, Greece.
 
 - **Application Security: Vulnerabilities and Countermeasures**, February 2020.  
   Hellenic Republic Ministry of Foreign Affairs, Informatics Directorate, Athens, Greece.
@@ -55,7 +55,7 @@ nav_order: 7
   National and Kapodistrian University of Athens, Department of Informatics and Telecommunications, Athens, Greece.
 
 - **[Ethics Collide: Security and Disobedience over the Web](https://www.youtube.com/watch?v=SMMbYoZJESw)**, May 2016.  
-  TEDx University of Piraeus, Athens, <span class="text-nowrap">Greece. <a href="/assets/img/TEDx_Pireus.jpg" title="Photo from the event" aria-label="Photo from the event"><i class="fa-solid fa-camera" style="font-size: 0.9em; opacity: 0.65"></i></a></span>
+  TEDx University of Piraeus, Athens, Greece.
 
 - **Malware and Cryptography**, January 2016.  
   University of Piraeus, Department of Informatics, Athens, Greece.
