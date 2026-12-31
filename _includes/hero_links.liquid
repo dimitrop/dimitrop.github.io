@@ -12,6 +12,9 @@
   {% if s.orcid_id %}
     <li><a href="https://orcid.org/{{ s.orcid_id }}">ORCID</a></li>
   {% endif %}
+  {% if s.github_username %}
+    <li><a href="https://github.com/{{ s.github_username }}">GitHub</a></li>
+  {% endif %}
   {% if s.linkedin_username %}
     <li><a href="https://www.linkedin.com/in/{{ s.linkedin_username }}">LinkedIn</a></li>
   {% endif %}

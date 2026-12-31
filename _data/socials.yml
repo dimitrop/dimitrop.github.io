@@ -11,7 +11,6 @@
 email: dimitris.i.mitropoulos@gmail.com # your email address
 # facebook_id: # your facebook id
 # flickr_id: # your flickr id
-# github_username: # your GitHub user name
 # gitlab_username: # your GitLab user name
 # hal_id: # your HAL id (https://hal.science/)
 # ieee_id: # your ieeexplore.ieee.org/author/id
@@ -25,6 +24,7 @@ email: dimitris.i.mitropoulos@gmail.com # your email address
 scholar_userid: ryow8hIAAAAJ&hl # your Google Scholar ID
 dblp_url: https://dblp.org/pid/29/8061.html # your DBLP profile url
 orcid_id: 0000-0002-5061-9018 # your ORCID ID
+github_username: dimitrop # your GitHub user name
 linkedin_username: dimitro # your LinkedIn user name
 x_username: d1m1tr0 # your X handle
 mastodon_username: mastodon.social/@dimitro # your mastodon instance+username in the format instance.tld/@username
