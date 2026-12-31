@@ -61,7 +61,6 @@ I have also supervised the development of well-established program analysis
 frameworks that subsequent research and practice builds upon.
 At GRNET, I co-designed
 [AppStack](https://www.usenix.org/publications/loginonline/appstack-agile-platform-running-digital-public-services),
-the platform behind numerous digital public services,
-contributing to Greece's digital transformation.
+the platform behind numerous digital public services.
 I also helped deploy
-[the country's first large-scale network secured with quantum key distribution (QKD)](https://arxiv.org/pdf/2403.08526).
+[Greece's first large-scale network secured with quantum key distribution (QKD)](https://arxiv.org/pdf/2403.08526).
