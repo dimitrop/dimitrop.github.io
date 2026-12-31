@@ -21,7 +21,7 @@ nav_order: 7
   Athens University of Economics and Business, Department of Accounting and Finance, Athens, Greece.
 
 - **[AppStack: An Open Source Cloud Native Platform for Running Digital Public Services](https://www.youtube.com/watch?v=Ed9r3nWLMFI)**, October 2024.  
-  SREcon24 Europe / Middle East / Africa (SREcon24 EMEA), Dublin, Ireland.
+  USENIX SREcon24 Europe / Middle East / Africa (SREcon24 EMEA), Dublin, Ireland.
 
 - **Bloat Beneath Python's Scales: A Fine-Grained Inter-Project Dependency Analysis**, June 2024.  
   Software Systems Engineering Group (SSE) Seminar, University College London, UK.
