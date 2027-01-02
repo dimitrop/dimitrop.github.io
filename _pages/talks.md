@@ -27,7 +27,7 @@ nav_order: 7
   Software Systems Engineering Group (SSE) Seminar, University College London, UK.
 
 - **AppStack: An Agile Platform for Running Digital Public Services**, June 2024.  
-  Athens University of Economics and Business, Department of Management Science and Technology, Athens, Greece.
+  Business Analytics Lab (BALab), Athens University of Economics and Business, Department of Management Science and Technology, Athens, Greece.
 
 - **[Operating Digital Public Services with OSS](https://www.youtube.com/watch?v=I9ZQ4zvBvaw)**,
   November 2022.  
@@ -50,7 +50,7 @@ nav_order: 7
   University of the Aegean, Department of Information and Communication Systems Engineering, Samos, Greece.
 
 - **How to Train your Browser: Preventing XSS Attacks Using Contextual Script Fingerprints**, December 2016.  
-  Athens University of Economics and Business, Department of Management Science and Technology, Athens, Greece.
+  Business Analytics Lab (BALab), Athens University of Economics and Business, Department of Management Science and Technology, Athens, Greece.
 
 - **How to Train your Browser: Preventing XSS Attacks Using Contextual Script Fingerprints**, November 2016.  
   National and Kapodistrian University of Athens, Department of Informatics and Telecommunications, Athens, Greece.
