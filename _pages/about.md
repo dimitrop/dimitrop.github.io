@@ -30,7 +30,7 @@ latest_posts:
 I am an Associate Professor at the
 [National and Kapodistrian University of Athens](https://www.uoa.gr)
 (NKUA) in the [Department of Business Administration](https://ba.uoa.gr/),
-where I lead the [ASSERT Lab](https://assert.ba.uoa.gr/).
+where I lead the [Advanced Software Security, Engineering, and Reliability Laboratory (ASSERT Lab)](https://assert.ba.uoa.gr/).
 I am also Head of the Cybersecurity and Digital Resilience Directorate at the
 [National Infrastructures for Research and Technology](https://grnet.gr/en/) (GRNET),
 where my teams and I safeguard national infrastructures
