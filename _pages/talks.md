@@ -40,7 +40,8 @@ nav_order: 7
   Keynote Speaker, MyData.org Community and General Meeting, National Centre of Scientific Research Demokritos, Athens, Greece.
 
 - **Time Present and Time Past: Analyzing the Evolution of JavaScript Code in the Wild**, April 2019.  
-  National Technical University of Athens, School of Electrical and Computer Engineering, Athens, Greece.
+  Network Management and Optimal Design Laboratory (NETMODE Lab), National Technical University of Athens,
+  School of Electrical and Computer Engineering, Athens, Greece.
 
 - **Securing the Operations and Services of the Greek Research and Technology Network (GRNET)**, March 2019.  
   National Centre of Scientific Research Demokritos, Institute of Informatics and Telecommunications, Athens, Greece.
