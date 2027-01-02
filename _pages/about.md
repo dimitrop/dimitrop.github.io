@@ -43,7 +43,7 @@ such as SQL injection and cross-site scripting.
 I then spent two years as a Postdoctoral Researcher in the
 [Computer Science Department](https://www.cs.columbia.edu/) of
 [Columbia University](https://www.columbia.edu/),
-where I was a member of the Network Security Lab,
+where I was a member of the Network Security Laboratory (NSL),
 led by [Angelos Keromytis](https://angelosk.github.io/).
 
 I am interested in building software that is both reliable and secure.
